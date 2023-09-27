@@ -64,3 +64,13 @@ Renter could accept or reject the conversation request from rentee.
 
 - As a renter, I want to accept or reject the conversation request from rentee.
 - As a renter, I want to chat with rentee, so that I can show related information of my house in detail.
+
+## Personality Assessment Before Posting a Listing/Sending Match Request to a Listing - Renter & Rentee
+
+## Search and Interact with Listings - Rentee
+
+Rentee could search for, sort and open the returned listings.
+
+- As a rentee, I want to serach for listings under customized conditions, so that I can see only the listings I want.
+- As a rentee, I want to sort listings according to some indexes, so that I can see the most suitable listings without wasting time on unsuitable ones.
+- As a rentee, I want to open listings and see the contents so that I can judge whether the room is suitable for me and connect to the renter.
