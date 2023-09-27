@@ -20,7 +20,7 @@ Administrative access is achieved through a special login account. App administr
 
 # Epics
 
-## Manage Listings
+## Manage Listings - Renter & Admins
 Renter could manage and modify their listing anytime after them posted it. Renter need to login with password, and they can only modify the listings created by them.
 
 - As a renter, I want to login with my account name and password
