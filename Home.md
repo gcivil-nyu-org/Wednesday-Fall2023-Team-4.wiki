@@ -52,3 +52,15 @@ Rentee could login with his account name and password. Clicking the button 'Find
 - As a rentee , I want to verified my account
 - As a rentee , I want to upload and modify the profile picture.
 - As a rentee , I want to reset my password.
+
+## Connnected and interacted with renter/rentee - Renter & Rentee
+
+Rentee could initialize a request to have a conversation with renter. After renter accept it, rentee could talk with renter.
+
+- As a rentee, I want to iitialize a request to hvae conversation with renter, so that I can communicate with renter.
+- As a rentee, I want to chat with renter, so that I can learn about the related information in detail.
+
+Renter could accept or reject the conversation request from rentee.
+
+- As a renter, I want to accept or reject the conversation request from rentee.
+- As a renter, I want to chat with rentee, so that I can show related information of my house in detail.
