@@ -74,3 +74,7 @@ Rentee could search for, sort and open the returned listings.
 - As a rentee, I want to serach for listings under customized conditions, so that I can see only the listings I want.
 - As a rentee, I want to sort listings according to some indexes, so that I can see the most suitable listings without wasting time on unsuitable ones.
 - As a rentee, I want to open listings and see the contents so that I can judge whether the room is suitable for me and connect to the renter.
+
+## Manage Users - Admin
+
+## Perform all consistent CRUD operations in database
