@@ -21,6 +21,19 @@ Administrative access is achieved through a special login account. App administr
 # Epics
 
 ## Manage Listings
+Renter could manage and modify their listing anytime after them posted it. Renter need to login with password, and they can only modify the listings created by them.
+
+- As a renter, I want to login with my account name and password
+- As a renter, I want to click the 'Find a roommate' button to switch to renter mode.
+- As a renter, I want to post a listing so that rentee could view it.
+- As a renter, I want to modify my listings to change related information.
+- As a renter, I want to delete my listing when I do not need a roommate anymore.
+
+Admins could manage all the listings that have been posted yet.
+
+- As a admins, I want to login with super account to work as Administrater.
+- As a admins, I want to inform the renter and delete listing when it is inappropriate for our community.
+- As a admins, I want to sort the list of listing so that I can search for the desired listing.
 
 
 
