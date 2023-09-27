@@ -35,5 +35,20 @@ Admins could manage all the listings that have been posted yet.
 - As a admins, I want to inform the renter and delete listing when it is inappropriate for our community.
 - As a admins, I want to sort the list of listing so that I can search for the desired listing.
 
+## Account registration and  management - Renter & Rentee
 
+Renter could login with his account name and password. Clicking the button 'Find a roommate' to work as renter.
 
+- As a renter, I want to login with my account name and password
+- As a renter, I want to edit the related information in my profile.
+- As a renter, I want to verified my account
+- As a renter, I want to upload and modify the profile picture.
+- As a renter, I want to reset my password.
+
+Rentee could login with his account name and password. Clicking the button 'Find a house' to work as rentee.
+
+- As a rentee , I want to login with my account name and password
+- As a rentee , I want to edit the related information in my profile.
+- As a rentee , I want to verified my account
+- As a rentee , I want to upload and modify the profile picture.
+- As a rentee , I want to reset my password.
