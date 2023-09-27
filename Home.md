@@ -16,6 +16,6 @@ After selecting the "Find a house" option, the user will operate as a rentee.The
 
 ## [Admin](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/wiki/High-Level-Analysis#Admin)
 
-Administrative access is achieved through a special login account. App administrators have the ability to make any consistent change in the database through the admin portal e.g.  delete rental listings that do not meet community requirements.
+Administrative access is achieved through a special login account. App administrators have the ability to make any consistent change in the database through the admin portal e.g.  delete rental listings that do not meet community requirements. Admins can also sort the listing in specific order.
 
 
