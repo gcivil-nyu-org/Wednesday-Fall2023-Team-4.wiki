@@ -2,3 +2,20 @@
 # High Level Analysis
 
 ![High-Level Context Diagram](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/assets/120235952/82193d62-f7bc-416f-95ac-bb74835c9755)
+
+
+[User Personas](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/wiki/High-Level-Analysis#user-personas)
+
+[Renter](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/wiki/High-Level-Analysis#Renter)
+
+After selecting the "Finding roommates" option, the user will operate as a renter. The renter can create a roommate recruitment notice, specifying the duration of the notice, the location of the house, the number of desired roommates, and upload relevant pictures and basic information about the house.These options will be implemented through built-in selection boxes, and the renter can further add specific details through additional text descriptions. After posting a room listing, renters will get a list of recommended users based on the content of the listing, and the list will be arranged in decreasing order of matched score.
+
+[Rentee](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/wiki/High-Level-Analysis#Rentee)
+
+After selecting the "Find a house" option, the user will operate as a rentee.They can use filters to select their preferred location and duration of the lease. The search results will be displayed based on rentee’s preferences and  the matching level between the rentee's information and the preferences of renters.The rentee can initiate a conversation request with the renter to request further communication and specific details.
+
+[Admin](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/wiki/High-Level-Analysis#Admin)
+
+Administrative access is achieved through a special login account. App administrators have the ability to make any consistent change in the database through the admin portal e.g.  delete rental listings that do not meet community requirements.
+
+
