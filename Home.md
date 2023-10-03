@@ -79,4 +79,16 @@ Rentee could search for, sort and open the returned listings.
 
 ## Perform all consistent CRUD operations in database - Admin
 
-#High Level Design
+# High Level Design
+
+## Registration and Login
+    We plan to use existing Django libraries built for user registration and login
+
+## Manage Listings for Renter
+![RenterManageListingsHLD](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/assets/14277620/4bc10fca-abd2-4f76-888b-ccdec8199e49)
+
+## Manage Listings for Rentee
+![RenteeManageListingsHLD](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/assets/14277620/f6cfdd12-43e7-4577-9ec0-487e01b10c05)
+
+## Renter - Rentee Interaction
+![RenterRenteeInteraction](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/assets/14277620/3f25649b-259a-4948-8fcf-97467ad651a0)
