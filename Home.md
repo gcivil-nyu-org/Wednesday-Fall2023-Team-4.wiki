@@ -78,3 +78,5 @@ Rentee could search for, sort and open the returned listings.
 ## Manage Users - Admin
 
 ## Perform all consistent CRUD operations in database - Admin
+
+#High Level Design
