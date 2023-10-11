@@ -83,6 +83,8 @@ Rentee could search for, sort and open the returned listings.
 
 ## Registration and Login
     We plan to use existing Django libraries built for user registration and login
+![register drawio (1)](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/assets/120235952/ad691255-b131-4f60-ae32-b91fc810a549)
+![login drawio](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/assets/120235952/3b904e89-a2e5-4b16-8ba6-580d65a632d4)
 
 ## Manage Listings for Renter
 ![RenterManageListingsHLD](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-4/assets/14277620/4bc10fca-abd2-4f76-888b-ccdec8199e49)
